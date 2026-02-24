@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "gamerule",
+  "definition": {
+    "type": "Number",
+    "displayName": "Chance of Creepweed dropping",
+    "description": "0 is 0% and 10 100%",
+    "category": "DROPS",
+    "defaultValueLogic": false,
+    "defaultValueNumber": 4
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "mod_elements": [
+    {
+      "name": "Creepweed",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creepweed",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/creepig/models/item/creepweed.json",
+          "src/main/java/dev/armadillomike/creepig/item/CreepweedItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Creepweeddrops",
+      "type": "gamerule",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creepweeddrops",
+      "metadata": {
+        "type": "number",
+        "files": []
+      }
+    },
+    {
+      "name": "Cwdroppro",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cwdroppro",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/dev/armadillomike/creepig/procedures/CwdropproProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "InfestedOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infested_on_effect_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/dev/armadillomike/creepig/procedures/InfestedOnEffectActiveTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Infested",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infested",
+      "metadata": {
+        "files": [
+          "src/main/java/dev/armadillomike/creepig/potion/InfestedMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "CreepweedPlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creepweed_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/dev/armadillomike/creepig/procedures/CreepweedPlayerFinishesUsingItemProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.creepig.creepweed": "Creepweed",
+      "gamerule.creepweeddrops": "Chance of Creepweed dropping",
+      "gamerule.creepweeddrops.description": "0 is 0% and 10 100%",
+      "effect.creepig.infested": "Infested"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/dev/armadillomike/creepig/init/CreepigModGameRules.java",
+      "src/main/java/dev/armadillomike/creepig/init/CreepigModMobEffects.java",
+      "src/main/java/dev/armadillomike/creepig/init/CreepigModItems.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/dev/armadillomike/creepig/CreepigMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "creepig",
+    "modName": "creepig",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "dev.armadillomike.creepig"
+  },
+  "mcreatorVersion": 202500345720
+}

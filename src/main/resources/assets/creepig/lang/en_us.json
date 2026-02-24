@@ -1,0 +1,6 @@
+{
+  "item.creepig.creepweed": "Creepweed",
+  "gamerule.creepweeddrops": "Chance of Creepweed dropping",
+  "gamerule.creepweeddrops.description": "0 is 0% and 10 100%",
+  "effect.creepig.infested": "Infested"
+}

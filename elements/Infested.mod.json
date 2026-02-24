@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Infested",
+    "icon": "infested_img",
+    "color": {
+      "value": -16738048,
+      "falpha": 0.0
+    },
+    "particle": {
+      "value": "CAMPFIRE_SIGNAL_SMOKE"
+    },
+    "onAddedSound": {
+      "value": "block.azalea.place"
+    },
+    "isInstant": false,
+    "mobEffectCategory": "BENEFICIAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": {
+      "name": "InfestedOnEffectActiveTick"
+    }
+  }
+}
