@@ -11,52 +11,8 @@
           "src/main/resources/assets/creepig/models/item/creepweed.json",
           "src/main/java/dev/armadillomike/creepig/item/CreepweedItem.java"
         ]
-      }
-    },
-    {
-      "name": "Creepweeddrops",
-      "type": "gamerule",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "creepweeddrops",
-      "metadata": {
-        "type": "number",
-        "files": []
-      }
-    },
-    {
-      "name": "Cwdroppro",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cwdroppro",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/dev/armadillomike/creepig/procedures/CwdropproProcedure.java"
-        ]
-      }
+      },
+      "path": "~/CreepWeed"
     },
     {
       "name": "InfestedOnEffectActiveTick",
@@ -90,7 +46,8 @@
         "files": [
           "src/main/java/dev/armadillomike/creepig/procedures/InfestedOnEffectActiveTickProcedure.java"
         ]
-      }
+      },
+      "path": "~/InfestedEffect"
     },
     {
       "name": "Infested",
@@ -102,7 +59,8 @@
         "files": [
           "src/main/java/dev/armadillomike/creepig/potion/InfestedMobEffect.java"
         ]
-      }
+      },
+      "path": "~/InfestedEffect"
     },
     {
       "name": "CreepweedPlayerFinishesUsingItem",
@@ -120,7 +78,58 @@
         "files": [
           "src/main/java/dev/armadillomike/creepig/procedures/CreepweedPlayerFinishesUsingItemProcedure.java"
         ]
-      }
+      },
+      "path": "~/CreepWeed"
+    },
+    {
+      "name": "CreeperDropWeed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creeper_drop_weed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/dev/armadillomike/creepig/procedures/CreeperDropWeedProcedure.java"
+        ]
+      },
+      "path": "~/CreepWeed"
+    },
+    {
+      "name": "Creepig",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creepig",
+      "metadata": {
+        "files": [
+          "src/main/java/dev/armadillomike/creepig/client/renderer/CreepigRenderer.java",
+          "src/main/java/dev/armadillomike/creepig/entity/CreepigEntity.java",
+          "src/main/resources/assets/creepig/models/item/creepig_spawn_egg.json"
+        ]
+      },
+      "path": "~/Creepig"
     }
   ],
   "variable_elements": [],
@@ -130,33 +139,50 @@
   "language_map": {
     "en_us": {
       "item.creepig.creepweed": "Creepweed",
-      "gamerule.creepweeddrops": "Chance of Creepweed dropping",
-      "gamerule.creepweeddrops.description": "0 is 0% and 10 100%",
-      "effect.creepig.infested": "Infested"
+      "effect.creepig.infested": "Infested",
+      "item.creepig.creepig_spawn_egg": "Creepig Spawn Egg",
+      "entity.creepig.creepig": "Creepig"
     }
   },
   "metadata": {
     "files": [
-      "src/main/java/dev/armadillomike/creepig/init/CreepigModGameRules.java",
       "src/main/java/dev/armadillomike/creepig/init/CreepigModMobEffects.java",
       "src/main/java/dev/armadillomike/creepig/init/CreepigModItems.java",
+      "src/main/java/dev/armadillomike/creepig/init/CreepigModEntityRenderers.java",
+      "src/main/java/dev/armadillomike/creepig/init/CreepigModEntities.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/dev/armadillomike/creepig/CreepigMod.java"
+      "src/main/java/dev/armadillomike/creepig/CreepigMod.java",
+      "src/main/java/dev/armadillomike/creepig/init/CreepigModTabs.java"
     ]
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "CreepWeed",
+        "children": []
+      },
+      {
+        "name": "InfestedEffect",
+        "children": []
+      },
+      {
+        "name": "Creepig",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "creepig",
     "modName": "creepig",
     "version": "1.0.0",
-    "author": "MCreator",
-    "websiteURL": "https://mcreator.net",
-    "license": "Not specified",
+    "description": "Adds the Creepig",
+    "author": "ArmadilloMike",
+    "websiteURL": "https://armadillomike.dev",
+    "license": "All Rights Reserved",
     "serverSideOnly": false,
+    "modPicture": "infested_image",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],

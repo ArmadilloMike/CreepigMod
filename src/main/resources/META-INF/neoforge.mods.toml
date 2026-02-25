@@ -1,14 +1,16 @@
 modLoader="javafml"
 loaderVersion="[4,)"
-license="Not specified"
+license="All Rights Reserved"
 
 [[mods]]
 modId="creepig"
 version="1.0.0"
 displayName="creepig"
-displayURL="https://mcreator.net"
+displayURL="https://armadillomike.dev"
+logoFile="logo.png"
 credits="Created using mod maker MCreator - https://mcreator.net/about"
-authors="MCreator"
+authors="ArmadilloMike"
+description="Adds the Creepig"
 
 # Start of user code block mod configuration
 # End of user code block mod configuration

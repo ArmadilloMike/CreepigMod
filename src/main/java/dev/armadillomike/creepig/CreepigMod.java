@@ -25,8 +25,10 @@ import java.util.HashMap;
 import java.util.Collection;
 import java.util.ArrayList;
 
+import dev.armadillomike.creepig.init.CreepigModTabs;
 import dev.armadillomike.creepig.init.CreepigModMobEffects;
 import dev.armadillomike.creepig.init.CreepigModItems;
+import dev.armadillomike.creepig.init.CreepigModEntities;
 
 @Mod("creepig")
 public class CreepigMod {
@@ -39,6 +41,8 @@ public class CreepigMod {
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
 		CreepigModItems.REGISTRY.register(modEventBus);
+		CreepigModEntities.REGISTRY.register(modEventBus);
+		CreepigModTabs.REGISTRY.register(modEventBus);
 		CreepigModMobEffects.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init

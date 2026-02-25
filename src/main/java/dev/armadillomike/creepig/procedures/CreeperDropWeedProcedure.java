@@ -15,10 +15,9 @@ import net.minecraft.server.level.ServerLevel;
 import javax.annotation.Nullable;
 
 import dev.armadillomike.creepig.init.CreepigModItems;
-import dev.armadillomike.creepig.CreepigMod;
 
 @EventBusSubscriber
-public class CwdropproProcedure {
+public class CreeperDropWeedProcedure {
 	@SubscribeEvent
 	public static void onEntityDeath(LivingDeathEvent event) {
 		if (event.getEntity() != null) {
@@ -35,13 +34,11 @@ public class CwdropproProcedure {
 			return;
 		if (entity instanceof Creeper) {
 			if (Math.random() > 0.4) {
-				CreepigMod.queueServerWork(10, () -> {
-					if (world instanceof ServerLevel _level) {
-						ItemEntity entityToSpawn = new ItemEntity(_level, x, (y + 1), z, new ItemStack(CreepigModItems.CREEPWEED.get()));
-						entityToSpawn.setPickUpDelay(10);
-						_level.addFreshEntity(entityToSpawn);
-					}
-				});
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, x, (y + 1), z, new ItemStack(CreepigModItems.CREEPWEED.get()));
+					entityToSpawn.setPickUpDelay(10);
+					_level.addFreshEntity(entityToSpawn);
+				}
 			}
 		}
 	}
